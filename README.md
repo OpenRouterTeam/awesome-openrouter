@@ -80,6 +80,7 @@ A curated list of apps and tools that work with [OpenRouter](https://openrouter.
 - [Octomind](#octomind)
 - [Omnara](#omnara)
 - [OpenClaw (Moltbot)](#openclaw-moltbot)
+- [OpenClaw Launch](#openclaw-launch)
 - [OpenRouter CLI](#openrouter-cli)
 - [OpenRouter MCP Multimodal](#openrouter-mcp-multimodal)
 - [openrouter-rs](#openrouter-rs)
@@ -790,6 +791,18 @@ A personal AI assistant you run on your own devices. Connects to WhatsApp, Teleg
 `productivity` [![Open Source](https://img.shields.io/badge/Open%20Source-green)](https://github.com/openclaw/openclaw)
 
 [Documentation](https://docs.openclaw.ai/providers/openrouter)
+
+---
+
+### [OpenClaw Launch](https://openclawlaunch.com)
+
+<img src="./apps/openclaw-launch/logo.png" alt="OpenClaw Launch logo" width="64" height="64">
+
+Managed hosting for OpenClaw and Hermes Agent. Deploy a personal AI agent to Telegram, Discord, WhatsApp and more in about a minute, then run it on your own OpenRouter key or on included credits.
+
+`chat` `productivity`
+
+[Documentation](https://openclawlaunch.com/guides/openclaw-openrouter)
 
 ---
 
