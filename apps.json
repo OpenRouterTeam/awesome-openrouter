@@ -13,6 +13,20 @@
     "dateAdded": "2026-08-16"
   },
   {
+    "slug": "agav",
+    "name": "agav",
+    "description": "Terminal-native AI coding assistant for real repositories. Inspect code, edit files, run tests, and verify changes from the CLI.",
+    "url": "https://agav.dev",
+    "docs": "https://docs.agav.dev/getting-started/providers#openrouter",
+    "tags": [
+      "coding",
+      "productivity",
+      "research"
+    ],
+    "openSource": "https://github.com/prapaa-ai/agav",
+    "dateAdded": "2026-11-15"
+  },
+  {
     "slug": "agent-qa",
     "name": "Agent QA",
     "description": "Self-improving QA agent for natural-language web and mobile tests. Bring an OpenRouter API key through its OpenAI-compatible provider and retain evidence and test memory across runs.",
@@ -183,6 +197,19 @@
     "dateAdded": "2025-01-14"
   },
   {
+    "slug": "big-agi",
+    "name": "Big-AGI",
+    "description": "The AI workspace for experts: switch across 800+ models mid-chat using your OpenRouter key, other providers, and local models, tune 40+ parameters, and Beam models side by side. Self-hostable, built on a native-protocol engine: reliable, hyper-configurable, and fast.",
+    "url": "https://big-agi.com",
+    "docs": "https://big-agi.com/docs/connect-openrouter",
+    "tags": [
+      "chat",
+      "research"
+    ],
+    "openSource": "https://github.com/enricoros/big-AGI",
+    "dateAdded": "2026-11-19"
+  },
+  {
     "slug": "boltai",
     "name": "BoltAI",
     "description": "The best AI app for Mac. Instantly switch between 300+ AI models, from a single native app.",
@@ -271,6 +298,18 @@
     "dateAdded": "2026-02-04"
   },
   {
+    "slug": "clips-kitty",
+    "name": "Clips Kitty",
+    "description": "Free, open-source desktop app that turns long videos and streams into vertical clips with captions. It runs locally by default; sign in with OpenRouter to run the clip scoring and transcription on a model you choose.",
+    "url": "https://colingpt9.github.io/clips-studio/",
+    "docs": "https://github.com/ColinGPT9/clips-studio/blob/main/docs/AI-BACKENDS.md#2-openrouter-recommended-cloud-ai",
+    "tags": [
+      "creative"
+    ],
+    "openSource": "https://github.com/ColinGPT9/clips-studio",
+    "dateAdded": "2026-10-01"
+  },
+  {
     "slug": "cloudflare",
     "name": "Cloudflare AI Gateway",
     "description": "Monitor, control, and optimize your AI applications.",
@@ -294,6 +333,19 @@
     ],
     "openSource": "https://github.com/Agent-Field/CodeAF",
     "dateAdded": "2026-10-30"
+  },
+  {
+    "slug": "codewhale",
+    "name": "Codewhale",
+    "description": "Open-source coding agent for your terminal, written in Rust. Bring your own OpenRouter key to choose models, edit code, run commands, and delegate work to multiple agents.",
+    "url": "https://codewhale.net",
+    "docs": "https://codewhale.net/en/models",
+    "tags": [
+      "coding",
+      "productivity"
+    ],
+    "openSource": "https://github.com/codewhale-hq/Codewhale",
+    "dateAdded": "2026-11-12"
   },
   {
     "slug": "conduit",
@@ -411,6 +463,18 @@
     ],
     "openSource": "https://github.com/InternScience/InternAgent",
     "dateAdded": "2026-06-10"
+  },
+  {
+    "slug": "iolys",
+    "name": "iolys",
+    "description": "AI coding assistant for C# and .NET in Visual Studio 2026. Bring your own OpenRouter API key to discover models, use workspace and MCP tools, attach images with supported models, and track credits and conversation costs.",
+    "url": "https://getiolys.com",
+    "docs": "https://getiolys.com/providers/openrouter",
+    "tags": [
+      "coding"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-09-22"
   },
   {
     "slug": "junie",
@@ -876,6 +940,19 @@
     "dateAdded": "2026-09-04"
   },
   {
+    "slug": "scatter",
+    "name": "Scatter",
+    "description": "Scatter is a study app with a mind map that grows with each question. Open an unfamiliar term as a new branch, keep the original explanation in view, and choose OpenRouter models for different tasks.",
+    "url": "https://scatter.study",
+    "docs": "https://github.com/ctrlaltjakub/scatter#get-started",
+    "tags": [
+      "research",
+      "chat"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-11-17"
+  },
+  {
     "slug": "shakespeare",
     "name": "Shakespeare",
     "description": "An open-source browser-based AI application builder that works entirely in-browser without a backend. Supports OpenRouter, OpenCode, OpenAI, Anthropic, and more.",
@@ -899,6 +976,19 @@
     ],
     "openSource": "https://github.com/RikyZ90/ShibaClaw",
     "dateAdded": "2026-05-03"
+  },
+  {
+    "slug": "sidenote-pro",
+    "name": "SideNote Pro",
+    "description": "A native Windows AI assistant that docks beside your applications. Connect OpenRouter, choose your AI models, and keep assistance visible while you work.",
+    "url": "https://sidenotepro.com",
+    "docs": "https://sidenotepro.com/guide/connect-openrouter",
+    "tags": [
+      "chat",
+      "productivity"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-11-12"
   },
   {
     "slug": "sillytavern",
@@ -991,6 +1081,19 @@
     "dateAdded": "2026-01-15"
   },
   {
+    "slug": "sugabots",
+    "name": "Sugabots",
+    "description": "A self-hosted workspace where people and AI agents work together: put bots in shared pods, talk with them in threads and channels, and let them use tools, MCP connections and a sandboxed computer. Bring your own OpenRouter key, and everything stays in your own database.",
+    "url": "https://sugabots.ai",
+    "docs": "https://sugabots.ai/docs/models#openrouter",
+    "tags": [
+      "chat",
+      "productivity"
+    ],
+    "openSource": "https://github.com/nitrictech/sugabots",
+    "dateAdded": "2026-11-12"
+  },
+  {
     "slug": "superbot",
     "name": "Superbot",
     "description": "Your own AI agent: anything you can do on your computer, it can do, fast, and it runs your recurring tasks on a schedule across all your devices. Download at superbot.gg/download. Bring your own OpenRouter key or use ours.",
@@ -1051,6 +1154,19 @@
     ],
     "openSource": null,
     "dateAdded": "2026-08-06"
+  },
+  {
+    "slug": "vinaa",
+    "name": "Vinaa",
+    "description": "Native AI chat app for Mac. Sign in with OpenRouter to use hundreds of models, switch models mid-conversation, navigate long threads with an outline, add MCP tools, and keep your chat history local.",
+    "url": "https://www.vinaa.ai",
+    "docs": "https://vinaa.featurebase.app/help/articles/7600643-connect-openrouter",
+    "tags": [
+      "chat",
+      "productivity"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-11-20"
   },
   {
     "slug": "viralmint",

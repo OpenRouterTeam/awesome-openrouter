@@ -25,6 +25,7 @@ A curated list of apps and tools that work with [OpenRouter](https://openrouter.
 ## Table of Contents
 
 - [Aeon](#aeon)
+- [agav](#agav)
 - [Agent QA](#agent-qa)
 - [Agent Swarm](#agent-swarm)
 - [Agent Zero](#agent-zero)
@@ -38,6 +39,7 @@ A curated list of apps and tools that work with [OpenRouter](https://openrouter.
 - [Atomic Agent](#atomic-agent)
 - [Autohand Code CLI](#autohand-code-cli)
 - [Aventura](#aventura)
+- [Big-AGI](#big-agi)
 - [BoltAI](#boltai)
 - [Browser Use](#browser-use)
 - [Cai](#cai)
@@ -45,8 +47,10 @@ A curated list of apps and tools that work with [OpenRouter](https://openrouter.
 - [ChatLima](#chatlima)
 - [Chorus](#chorus)
 - [Cline](#cline)
+- [Clips Kitty](#clips-kitty)
 - [Cloudflare AI Gateway](#cloudflare-ai-gateway)
 - [CodeAF](#codeaf)
+- [Codewhale](#codewhale)
 - [Conduit](#conduit)
 - [CoWork OS](#cowork-os)
 - [Dexto](#dexto)
@@ -56,6 +60,7 @@ A curated list of apps and tools that work with [OpenRouter](https://openrouter.
 - [hax](#hax)
 - [Helicone](#helicone)
 - [InternAgent](#internagent)
+- [iolys](#iolys)
 - [Junie](#junie)
 - [Kilo Code](#kilo-code)
 - [Laminar](#laminar)
@@ -92,8 +97,10 @@ A curated list of apps and tools that work with [OpenRouter](https://openrouter.
 - [Roboflow Workflows](#roboflow-workflows)
 - [Roo Code](#roo-code)
 - [RouterChat](#routerchat)
+- [Scatter](#scatter)
 - [Shakespeare](#shakespeare)
 - [ShibaClaw](#shibaclaw)
+- [SideNote Pro](#sidenote-pro)
 - [SillyTavern](#sillytavern)
 - [Skales](#skales)
 - [SoulForge](#soulforge)
@@ -101,11 +108,13 @@ A curated list of apps and tools that work with [OpenRouter](https://openrouter.
 - [Speakeasy](#speakeasy)
 - [Spokenly](#spokenly)
 - [Stirrup](#stirrup)
+- [Sugabots](#sugabots)
 - [Superbot](#superbot)
 - [SurfMind](#surfmind)
 - [TraceRoot](#traceroot)
 - [twinny](#twinny)
 - [TypingMind](#typingmind)
+- [Vinaa](#vinaa)
 - [ViralMint](#viralmint)
 - [VT Code](#vt-code)
 - [Warden](#warden)
@@ -121,6 +130,18 @@ Autonomous agent framework that runs on GitHub Actions: cron-scheduled Markdown 
 `coding` `productivity` [![Open Source](https://img.shields.io/badge/Open%20Source-green)](https://github.com/aeonfun/aeon)
 
 [Documentation](https://github.com/aeonfun/aeon/blob/main/docs/harnesses.md)
+
+---
+
+### [agav](https://agav.dev)
+
+<img src="./apps/agav/logo.png" alt="agav logo" width="64" height="64">
+
+Terminal-native AI coding assistant for real repositories. Inspect code, edit files, run tests, and verify changes from the CLI.
+
+`coding` `productivity` `research` [![Open Source](https://img.shields.io/badge/Open%20Source-green)](https://github.com/prapaa-ai/agav)
+
+[Documentation](https://docs.agav.dev/getting-started/providers#openrouter)
 
 ---
 
@@ -280,6 +301,18 @@ A free, open source AI adventure and creative writing app
 
 ---
 
+### [Big-AGI](https://big-agi.com)
+
+<img src="./apps/big-agi/logo.png" alt="Big-AGI logo" width="64" height="64">
+
+The AI workspace for experts: switch across 800+ models mid-chat using your OpenRouter key, other providers, and local models, tune 40+ parameters, and Beam models side by side. Self-hostable, built on a native-protocol engine: reliable, hyper-configurable, and fast.
+
+`chat` `research` [![Open Source](https://img.shields.io/badge/Open%20Source-green)](https://github.com/enricoros/big-AGI)
+
+[Documentation](https://big-agi.com/docs/connect-openrouter)
+
+---
+
 ### [BoltAI](https://boltai.com)
 
 <img src="./apps/boltai/logo.png" alt="BoltAI logo" width="64" height="64">
@@ -364,6 +397,18 @@ Autonomous coding agent right in your IDE.
 
 ---
 
+### [Clips Kitty](https://colingpt9.github.io/clips-studio/)
+
+<img src="./apps/clips-kitty/logo.png" alt="Clips Kitty logo" width="64" height="64">
+
+Free, open-source desktop app that turns long videos and streams into vertical clips with captions. It runs locally by default; sign in with OpenRouter to run the clip scoring and transcription on a model you choose.
+
+`creative` [![Open Source](https://img.shields.io/badge/Open%20Source-green)](https://github.com/ColinGPT9/clips-studio)
+
+[Documentation](https://github.com/ColinGPT9/clips-studio/blob/main/docs/AI-BACKENDS.md#2-openrouter-recommended-cloud-ai)
+
+---
+
 ### [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/)
 
 <img src="./apps/cloudflare/logo.png" alt="Cloudflare AI Gateway logo" width="64" height="64">
@@ -385,6 +430,18 @@ Open-source software factory for open models. One terminal window for every proj
 `coding` [![Open Source](https://img.shields.io/badge/Open%20Source-green)](https://github.com/Agent-Field/CodeAF)
 
 [Documentation](https://agentfield.ai/docs/codeaf/connections)
+
+---
+
+### [Codewhale](https://codewhale.net)
+
+<img src="./apps/codewhale/logo.png" alt="Codewhale logo" width="64" height="64">
+
+Open-source coding agent for your terminal, written in Rust. Bring your own OpenRouter key to choose models, edit code, run commands, and delegate work to multiple agents.
+
+`coding` `productivity` [![Open Source](https://img.shields.io/badge/Open%20Source-green)](https://github.com/codewhale-hq/Codewhale)
+
+[Documentation](https://codewhale.net/en/models)
 
 ---
 
@@ -493,6 +550,18 @@ Open-source agentic framework for autonomous scientific discovery, deep research
 `research` `productivity` `coding` [![Open Source](https://img.shields.io/badge/Open%20Source-green)](https://github.com/InternScience/InternAgent)
 
 [Documentation](https://github.com/InternScience/InternAgent/blob/main/docs/openrouter.md)
+
+---
+
+### [iolys](https://getiolys.com)
+
+<img src="./apps/iolys/logo.png" alt="iolys logo" width="64" height="64">
+
+AI coding assistant for C# and .NET in Visual Studio 2026. Bring your own OpenRouter API key to discover models, use workspace and MCP tools, attach images with supported models, and track credits and conversation costs.
+
+`coding`
+
+[Documentation](https://getiolys.com/providers/openrouter)
 
 ---
 
@@ -928,6 +997,18 @@ A native OpenRouter client for iPhone, iPad, Mac, Apple Watch, and CarPlay. Chat
 
 ---
 
+### [Scatter](https://scatter.study)
+
+<img src="./apps/scatter/logo.png" alt="Scatter logo" width="64" height="64">
+
+Scatter is a study app with a mind map that grows with each question. Open an unfamiliar term as a new branch, keep the original explanation in view, and choose OpenRouter models for different tasks.
+
+`research` `chat`
+
+[Documentation](https://github.com/ctrlaltjakub/scatter#get-started)
+
+---
+
 ### [Shakespeare](https://shakespeare.diy)
 
 <img src="./apps/shakespeare/logo.png" alt="Shakespeare logo" width="64" height="64">
@@ -949,6 +1030,18 @@ Security-first AI agent with built-in WebUI, 22 providers, MCP support, prompt-i
 `productivity` `coding` [![Open Source](https://img.shields.io/badge/Open%20Source-green)](https://github.com/RikyZ90/ShibaClaw)
 
 [Documentation](https://github.com/RikyZ90/ShibaClaw#supported-providers)
+
+---
+
+### [SideNote Pro](https://sidenotepro.com)
+
+<img src="./apps/sidenote-pro/logo.png" alt="SideNote Pro logo" width="64" height="64">
+
+A native Windows AI assistant that docks beside your applications. Connect OpenRouter, choose your AI models, and keep assistance visible while you work.
+
+`chat` `productivity`
+
+[Documentation](https://sidenotepro.com/guide/connect-openrouter)
 
 ---
 
@@ -1036,6 +1129,18 @@ A lightweight framework for building agents. Bring your own OpenRouter key and u
 
 ---
 
+### [Sugabots](https://sugabots.ai)
+
+<img src="./apps/sugabots/logo.png" alt="Sugabots logo" width="64" height="64">
+
+A self-hosted workspace where people and AI agents work together: put bots in shared pods, talk with them in threads and channels, and let them use tools, MCP connections and a sandboxed computer. Bring your own OpenRouter key, and everything stays in your own database.
+
+`chat` `productivity` [![Open Source](https://img.shields.io/badge/Open%20Source-green)](https://github.com/nitrictech/sugabots)
+
+[Documentation](https://sugabots.ai/docs/models#openrouter)
+
+---
+
 ### [Superbot](https://superbot.gg)
 
 <img src="./apps/superbot/logo.png" alt="Superbot logo" width="64" height="64">
@@ -1093,6 +1198,18 @@ TypingMind is a powerful AI workspace for accessing top models from 18+ provider
 `chat`
 
 [Documentation](https://docs.typingmind.com/)
+
+---
+
+### [Vinaa](https://www.vinaa.ai)
+
+<img src="./apps/vinaa/logo.png" alt="Vinaa logo" width="64" height="64">
+
+Native AI chat app for Mac. Sign in with OpenRouter to use hundreds of models, switch models mid-conversation, navigate long threads with an outline, add MCP tools, and keep your chat history local.
+
+`chat` `productivity`
+
+[Documentation](https://vinaa.featurebase.app/help/articles/7600643-connect-openrouter)
 
 ---
 
