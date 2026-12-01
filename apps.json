@@ -27,6 +27,18 @@
     "dateAdded": "2026-11-15"
   },
   {
+    "slug": "agent-duel",
+    "name": "Agent Duel",
+    "description": "A desktop app for head-to-head coding agent battles, with single-agent mode and free inference. Pick the winning agent and continue from its work.",
+    "url": "https://agentduel.com",
+    "docs": "https://github.com/bottomless/agent-duel#develop-locally",
+    "tags": [
+      "coding"
+    ],
+    "openSource": "https://github.com/bottomless/agent-duel",
+    "dateAdded": "2026-11-11"
+  },
+  {
     "slug": "agent-qa",
     "name": "Agent QA",
     "description": "Self-improving QA agent for natural-language web and mobile tests. Bring an OpenRouter API key through its OpenAI-compatible provider and retain evidence and test memory across runs.",

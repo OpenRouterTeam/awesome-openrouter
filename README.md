@@ -26,6 +26,7 @@ A curated list of apps and tools that work with [OpenRouter](https://openrouter.
 
 - [Aeon](#aeon)
 - [agav](#agav)
+- [Agent Duel](#agent-duel)
 - [Agent QA](#agent-qa)
 - [Agent Swarm](#agent-swarm)
 - [Agent Zero](#agent-zero)
@@ -143,6 +144,18 @@ Terminal-native AI coding assistant for real repositories. Inspect code, edit fi
 `coding` `productivity` `research` [![Open Source](https://img.shields.io/badge/Open%20Source-green)](https://github.com/prapaa-ai/agav)
 
 [Documentation](https://docs.agav.dev/getting-started/providers#openrouter)
+
+---
+
+### [Agent Duel](https://agentduel.com)
+
+<img src="./apps/agent-duel/logo.png" alt="Agent Duel logo" width="64" height="64">
+
+A desktop app for head-to-head coding agent battles, with single-agent mode and free inference. Pick the winning agent and continue from its work.
+
+`coding` [![Open Source](https://img.shields.io/badge/Open%20Source-green)](https://github.com/bottomless/agent-duel)
+
+[Documentation](https://github.com/bottomless/agent-duel#develop-locally)
 
 ---
 
