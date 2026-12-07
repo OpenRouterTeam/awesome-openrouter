@@ -1,0 +1,9 @@
+name: "Locus"
+description: "Oracle's open-source Python SDK for AI agents and multi-agent workflows. Point any agent at OpenRouter with the openrouter: model prefix; consequential tool calls pass a policy gate that can allow them, hold them for a person or deny them."
+url: "https://locusagents.ai"
+docs: "https://locusagents.ai/concepts/providers/openai-compatible/#openrouter-and-togetherai"
+tags:
+  - coding
+  - productivity
+open_source: "https://github.com/oracle/locus"
+date_added: "2026-12-07"
