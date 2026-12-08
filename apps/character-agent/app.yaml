@@ -1,5 +1,5 @@
-name: "Character Agent"
-description: "AI character chat and roleplay on iPhone and iPad: editable memory, hands-free voice with local cloning, illustrated chats, character card import/export, personas, lorebooks, and branching stories. Build worlds with an AI agent, extend it with MCP tools, and bring your own OpenRouter API key."
+name: "Character Agent: AI Chat, Memory You Control - SillyTavern Alternative for iOS"
+description: "AI character chat and roleplay for iPhone and iPad: editable memory, hands-free voice, local voice cloning, image generation, and branching chats. Use an AI agent, lorebooks, personas, and MCP tools to build worlds. Import/export character cards, store chats locally, and use your own OpenRouter key."
 url: "https://characteragent.ai"
 docs: "https://characteragent.ai/use-your-own-api-key/"
 tags:
