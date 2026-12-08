@@ -1,3 +1,8 @@
+description: "AI character chat and roleplay for iPhone and iPad, with hands-free voice, persistent memories, and an assistant that builds characters and lorebooks. Connect your own OpenRouter account to choose your models."
+docs: "https://characteragent.ai/use-your-own-api-key/"
+tags:
+  - chat
+  - creative
 name: "Character Agent"
 url: "https://characteragent.ai"
 date_added: "2026-12-08"
