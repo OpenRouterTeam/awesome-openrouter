@@ -1,0 +1,7 @@
+name: "Brello"
+description: "AI usage and cost tracking for OpenRouter apps. Wrap your OpenRouter client in TypeScript or Python to record model, tokens, latency and credit cost per request, attribute spend to features and end users, with daily budgets, weekly cost reports and model-change alerts. Use your own OpenRouter key."
+url: "https://brello.app"
+docs: "https://docs.brello.app/typescript/openrouter"
+tags:
+  - productivity
+date_added: "2026-12-09"
