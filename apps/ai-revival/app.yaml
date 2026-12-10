@@ -1,0 +1,8 @@
+name: "AI Revival"
+description: "A multi-model AI chat app: GPT-4o, Claude, Gemini, Grok and more in one place, with memory that carries over between models, personas and group chats. Connect an OpenRouter key in Settings › API keys on any plan, the free one included."
+url: "https://ai-revival.com"
+docs: "https://ai-revival.com/guides/bring-your-own-key"
+tags:
+  - chat
+  - creative
+date_added: "2026-12-10"
