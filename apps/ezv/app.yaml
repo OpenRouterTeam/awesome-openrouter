@@ -1,0 +1,8 @@
+name: "ezv"
+description: "An AI video director: one line in, a finished video out. It writes the script, then makes the voices, pictures, clips, music and captions and edits them, with a hard budget per video. A CLI, an MCP server for coding agents and a desktop app, all on your own OpenRouter key."
+url: "https://github.com/robert-schmidt/ezv"
+docs: "https://github.com/robert-schmidt/ezv#install"
+tags:
+  - creative
+open_source: "https://github.com/robert-schmidt/ezv"
+date_added: "2026-12-12"
