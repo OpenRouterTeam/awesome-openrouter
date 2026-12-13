@@ -1,0 +1,9 @@
+name: "Ceres"
+description: "Use any LLM available on OpenRouter inside your Browser, VS Code, or JetBrains IDEs. Speak your prompts instead of typing, get help with coding and other tasks, and apply suggested changes directly to your web pages or code with one click."
+url: "https://ceres-assistant.com/"
+docs: "https://ceres-assistant.com/posts/connect-ceres-with-openrouter-and-hugging-face"
+tags:
+  - productivity
+  - coding
+  - chat
+date_added: "2026-12-13"
