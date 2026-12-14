@@ -1,0 +1,8 @@
+name: "Mercury CLI"
+description: "Open-source coding harness for your terminal. Switch between cloud and local models in the middle of a chat. Get models from different labs reviewing each other's commits. Use your own OpenRouter key and choose any model."
+url: "https://mercury-cli.ai"
+docs: "https://mercury-cli.ai/docs/providers-and-sign-in/"
+tags:
+  - coding
+open_source: "https://github.com/Whq02/MercuryCLI"
+date_added: "2026-12-04"
