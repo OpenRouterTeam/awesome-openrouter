@@ -1,0 +1,10 @@
+name: "Instrument"
+description: "Open-source AI workspace for everyday work, on Mac, Windows and Linux. Connect your OpenRouter account in one click or paste a key, switch models mid-chat, and keep every chat and memory as plain text files on your computer."
+url: "https://instrument.work"
+docs: "https://instrument.work/openrouter"
+tags:
+  - chat
+  - productivity
+  - research
+open_source: "https://github.com/instrument-org/instrument"
+date_added: "2026-12-14"
