@@ -463,6 +463,20 @@
     "dateAdded": "2026-02-04"
   },
   {
+    "slug": "instrument",
+    "name": "Instrument",
+    "description": "Open-source AI workspace for everyday work, on Mac, Windows and Linux. Connect your OpenRouter account in one click or paste a key, switch models mid-chat, and keep every chat and memory as plain text files on your computer.",
+    "url": "https://instrument.work",
+    "docs": "https://instrument.work/openrouter",
+    "tags": [
+      "chat",
+      "productivity",
+      "research"
+    ],
+    "openSource": "https://github.com/instrument-org/instrument",
+    "dateAdded": "2026-12-14"
+  },
+  {
     "slug": "internagent",
     "name": "InternAgent",
     "description": "Open-source agentic framework for autonomous scientific discovery, deep research, and experiment iteration. Use OpenRouter as the model gateway with your own API key.",
@@ -909,21 +923,6 @@
     ],
     "openSource": "https://github.com/moeru-ai/airi",
     "dateAdded": "2026-03-19"
-  },
-  {
-    "slug": "quests",
-    "name": "Quests",
-    "description": "The open-source app builder.",
-    "url": "https://quests.dev",
-    "docs": "https://quests.dev/providers/openrouter",
-    "tags": [
-      "chat",
-      "coding",
-      "productivity",
-      "creative"
-    ],
-    "openSource": "https://github.com/quests-org/quests",
-    "dateAdded": "2026-01-15"
   },
   {
     "slug": "roboflow",

@@ -60,6 +60,7 @@ A curated list of apps and tools that work with [OpenRouter](https://openrouter.
 - [GitHub Copilot](#github-copilot)
 - [hax](#hax)
 - [Helicone](#helicone)
+- [Instrument](#instrument)
 - [InternAgent](#internagent)
 - [iolys](#iolys)
 - [Junie](#junie)
@@ -95,7 +96,6 @@ A curated list of apps and tools that work with [OpenRouter](https://openrouter.
 - [PostHog](#posthog)
 - [PostQode](#postqode)
 - [Project AIRI](#project-airi)
-- [Quests](#quests)
 - [Roboflow Workflows](#roboflow-workflows)
 - [Roo Code](#roo-code)
 - [RouterChat](#routerchat)
@@ -555,6 +555,18 @@ Observability and Evaluation. Bring your OpenRouter key to supercharge your infe
 
 ---
 
+### [Instrument](https://instrument.work)
+
+<img src="./apps/instrument/logo.png" alt="Instrument logo" width="64" height="64">
+
+Open-source AI workspace for everyday work, on Mac, Windows and Linux. Connect your OpenRouter account in one click or paste a key, switch models mid-chat, and keep every chat and memory as plain text files on your computer.
+
+`chat` `productivity` `research` [![Open Source](https://img.shields.io/badge/Open%20Source-green)](https://github.com/instrument-org/instrument)
+
+[Documentation](https://instrument.work/openrouter)
+
+---
+
 ### [InternAgent](https://discovery.intern-ai.org.cn)
 
 <img src="./apps/internagent/logo.png" alt="InternAgent logo" width="64" height="64">
@@ -972,18 +984,6 @@ An open‑source virtual companion inspired by Neuro-sama that can chat, listen,
 `chat` [![Open Source](https://img.shields.io/badge/Open%20Source-green)](https://github.com/moeru-ai/airi)
 
 [Documentation](https://airi.moeru.ai/docs/en/)
-
----
-
-### [Quests](https://quests.dev)
-
-<img src="./apps/quests/logo.png" alt="Quests logo" width="64" height="64">
-
-The open-source app builder.
-
-`chat` `coding` `productivity` `creative` [![Open Source](https://img.shields.io/badge/Open%20Source-green)](https://github.com/quests-org/quests)
-
-[Documentation](https://quests.dev/providers/openrouter)
 
 ---
 
