@@ -1,0 +1,10 @@
+name: "TomoriBot"
+description: "Run multiple AI characters in one Discord server as customizable roleplay companions and practical assistants, with persistent memory and tool calling. Bring your own OpenRouter key for chat, image and video generation, voice replies, and audio transcription."
+url: "https://tomoribot.app/"
+docs: "https://docs.tomoribot.app/en/features/setup-administration/providers-and-models/#api-keys"
+tags:
+  - chat
+  - creative
+  - productivity
+open_source: "https://github.com/Bredrumb/TomoriBot"
+date_added: "2026-12-14"
