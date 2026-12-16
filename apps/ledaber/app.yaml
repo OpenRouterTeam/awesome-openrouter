@@ -1,0 +1,8 @@
+name: "Ledaber AI"
+description: "Research with a panel of models. Ledaber sharpens your question, runs several OpenRouter models independently, flags where they disagree, and writes one answer you can debate, follow up on, and export to Word, PowerPoint or PDF."
+url: "https://ledaber.ai"
+docs: "https://ledaber.ai/openrouter"
+tags:
+  - research
+  - productivity
+date_added: "2026-12-16"
