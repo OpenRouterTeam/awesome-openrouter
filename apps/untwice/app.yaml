@@ -1,0 +1,9 @@
+name: "UnTwice"
+description: "Open-source TypeScript SDK that finds repeated LLM calls and reuses eligible answers from your own cache, plus a local gateway that meters any OpenAI SDK. Bring your own OpenRouter key (gateway: --upstream openrouter)."
+url: "https://untwice.com/en/"
+docs: "https://github.com/BiVelio/bivelio-savings-layer#install-anywhere-in-60-seconds"
+tags:
+  - coding
+  - productivity
+open_source: "https://github.com/BiVelio/bivelio-savings-layer"
+date_added: "2026-12-17"
