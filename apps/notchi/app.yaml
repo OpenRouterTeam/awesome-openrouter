@@ -1,0 +1,9 @@
+name: "Notchi"
+description: "Your personal AI in the Mac notch and menu bar — local data, no account, bring your own key."
+url: "https://notch.website/?utm_source=openrouter&utm_medium=listing&utm_campaign=evergreen"
+docs: "https://notch.website/"
+tags:
+  - chat
+  - productivity
+open_source: "https://github.com/cyrus-cai/notchi"
+date_added: "2026-12-17"
