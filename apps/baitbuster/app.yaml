@@ -1,0 +1,7 @@
+name: "BaitBuster"
+description: "A browser extension that answers the question a clickbait YouTube title asks, in one or two sentences, before you watch. Bring your own OpenRouter key: it goes from your browser straight to OpenRouter, never to our server."
+url: "https://BaitBuster.app/?s=gh-openrouter"
+docs: "https://BaitBuster.app/own-key"
+tags:
+  - productivity
+date_added: "2026-12-18"
