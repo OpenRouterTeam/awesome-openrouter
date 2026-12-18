@@ -1,0 +1,9 @@
+name: "ai-panel"
+description: "MIT-licensed, self-hosted AI API gateway and token relay written in Go and React. Stores OpenRouter and other upstream keys, and exposes OpenAI and Anthropic compatible APIs with key-pool failover, rate limits, and prepaid usage billing."
+url: "https://ai.dtok.io"
+docs: "https://docs.ai.dtok.io"
+tags:
+  - productivity
+  - other
+open_source: "https://github.com/ai-dashboad/ai-panel"
+date_added: "2026-12-18"
