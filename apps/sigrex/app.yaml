@@ -1,0 +1,7 @@
+name: "Sigrex"
+description: "Trading automation platform for AI and code. Write strategies in JavaScript or run LLM agents that analyze markets and execute signals 24/7 across crypto, stocks and prediction markets."
+url: "https://www.sigrex.io"
+docs: "https://docs.sigrex.io/llm/connecting-llm-service"
+tags:
+  - other
+date_added: "2026-12-07"
