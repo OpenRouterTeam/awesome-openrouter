@@ -1,0 +1,9 @@
+name: "Extella"
+description: "Extella connects AI models, tools and devices into working systems. Any OpenRouter model with tool calling finds and runs checked Extella programs, so small models get exact, repeatable results."
+url: "https://extella.ai"
+docs: "https://github.com/extella-ai/extella-mcp/tree/main/examples/openrouter"
+tags:
+  - productivity
+  - other
+open_source: "https://github.com/extella-ai/extella-mcp"
+date_added: "2026-12-21"
