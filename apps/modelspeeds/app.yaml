@@ -1,0 +1,9 @@
+name: "ModelSpeeds"
+description: "Free LLM API benchmark tracking 81 OpenRouter models with live pricing, prompt caching rates, context windows, and streaming TTFT/tok/s snapshots, backed by a daily MIT-licensed JSON/CSV dataset."
+url: "https://modelspeeds.com"
+docs: "https://modelspeeds.com/methodology"
+tags:
+  - research
+  - other
+open_source: "https://github.com/lorem111/modelspeeds-data"
+date_added: "2026-12-22"
