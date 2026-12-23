@@ -1,0 +1,8 @@
+name: "Empryo"
+description: "Coding agent for desktop, terminal and phone. Maps your projects, edits code by name and checks its own work, with any OpenRouter model."
+url: "https://empryo.com"
+docs: "https://empryo.com/docs/providers/overview#openrouter"
+open_source: "https://github.com/proxysoul/Empryo"
+tags:
+  - coding
+date_added: "2026-05-14"
