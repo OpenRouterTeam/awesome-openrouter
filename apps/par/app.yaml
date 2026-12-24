@@ -1,0 +1,8 @@
+name: "Par by MokenLogic"
+description: "Par is a continual decision model for AI agents. It tracks corrections and cancellations without retraining, so agents using different OpenRouter models can check what still holds before acting and get a cited answer or an explicit ABSTAIN if evidence is missing."
+url: "https://mokenlogic.com/"
+docs: "https://mokenlogic.com/openrouter"
+tags:
+  - productivity
+  - coding
+date_added: "2026-12-24"
