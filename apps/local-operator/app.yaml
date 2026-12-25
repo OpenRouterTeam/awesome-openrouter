@@ -1,0 +1,10 @@
+name: "Local Operator"
+description: "A free, open-source app that runs a team of AI agents on your computer. A manager splits the job, a team of agents does the work, and a reviewer checks it. Bring your own OpenRouter API key."
+url: "https://local-operator.com"
+docs: "https://docs.local-operator.com/ecosystem"
+tags:
+  - coding
+  - productivity
+  - chat
+open_source: "https://github.com/damianvtran/local-operator"
+date_added: "2026-12-25"
