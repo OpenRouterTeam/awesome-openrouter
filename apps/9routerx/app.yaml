@@ -1,0 +1,9 @@
+name: "9RouterX"
+description: "Self-hosted LLM gateway and token saver in a single Go binary. Routes Claude Code, Cursor, Codex, and Cline across OpenRouter and 400+ provider entries with automatic failover, reversible context compaction, and per-key budgets."
+url: "https://9routerx.yanstd.dev"
+docs: "https://9routerx.yanstd.dev/docs"
+tags:
+  - coding
+  - productivity
+open_source: "https://github.com/yanstd888/9routerx"
+date_added: "2026-12-25"
