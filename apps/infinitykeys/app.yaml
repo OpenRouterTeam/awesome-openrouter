@@ -1,0 +1,9 @@
+name: "InfinityKeys"
+description: "Free, open-source desktop API key vault and AI gateway. Bring your own OpenRouter key, configure eligible free models, and connect compatible coding agents through one local endpoint."
+url: "https://infinitykeys.app"
+docs: "https://github.com/jacobcowanr/InfinityKeys/blob/main/docs/gateway-and-routing.md"
+tags:
+  - coding
+  - productivity
+open_source: "https://github.com/jacobcowanr/InfinityKeys"
+date_added: "2026-12-26"
