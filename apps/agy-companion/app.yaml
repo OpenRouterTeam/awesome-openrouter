@@ -1,0 +1,9 @@
+name: "Antigravity Companion"
+description: "Single-binary Rust plugin for Google Antigravity that brings OpenRouter models (with live coding-ready search, pricing, and Zero Data Retention enforcement) plus other BYOK/BYOM providers into Antigravity's native model picker, with live context and cost tracking."
+url: "https://jacksunwei.github.io/agy-companion/"
+docs: "https://jacksunwei.github.io/agy-companion/guides/openrouter-zdr.html"
+tags:
+  - coding
+  - productivity
+open_source: "https://github.com/Jacksunwei/agy-companion"
+date_added: "2026-12-27"
