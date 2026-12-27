@@ -1,0 +1,10 @@
+name: "VOOL Goblin"
+description: "Local-first AI personal assistant and coding workstation built with Node.js 22 and Tauri v2 for macOS, Windows, and Linux. Connect your own OpenRouter API key with OS Keychain storage, live per-token pricing, and 21-family KV prompt caching alongside local models."
+url: "https://vool.dev"
+docs: "https://vool.dev/openrouter-desktop"
+tags:
+  - coding
+  - chat
+  - productivity
+open_source: "https://github.com/Parad0x-Labs/vool"
+date_added: "2026-12-27"
