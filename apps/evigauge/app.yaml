@@ -1,0 +1,8 @@
+name: "Evigauge"
+description: "Observability for AI apps. Broadcast your OpenRouter requests to Evigauge to see errors, cost per request, savings and prompt changes, and run its analysis on your own OpenRouter key."
+url: "https://www.evigauge.com"
+docs: "https://github.com/evigauge-org/community/blob/main/docs/openrouter.md"
+tags:
+  - productivity
+  - research
+date_added: "2026-12-28"
