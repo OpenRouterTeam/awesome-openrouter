@@ -1,0 +1,9 @@
+name: "Nodecode"
+description: "Open-source terminal agent for coding and everyday work. It runs as one live Lisp program that you and the agent can change while it runs. Bring your own OpenRouter key and pick any model."
+url: "https://nodecode.ai"
+docs: "https://nodecode.ai/docs/quickstart#3-connect-a-provider"
+tags:
+  - coding
+  - productivity
+open_source: "https://github.com/nodecode-ai/nodecode"
+date_added: "2026-12-29"
