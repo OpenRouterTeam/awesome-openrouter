@@ -1,0 +1,8 @@
+name: "LLM-Shield-Proxy"
+description: "Self-hosted proxy that replaces detected personal data and secrets in requests to OpenRouter with stand-ins and restores them in replies, streamed or not."
+url: "https://llmshieldproxy.com"
+docs: "https://llmshieldproxy.com/docs/guides/openrouter/"
+tags:
+  - other
+open_source: "https://github.com/ninadphalak/LLM-Shield-Proxy"
+date_added: "2026-12-29"
