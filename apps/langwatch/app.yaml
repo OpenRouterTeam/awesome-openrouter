@@ -1,0 +1,9 @@
+name: "LangWatch"
+description: "Open-source platform to trace, evaluate and test LLM apps and agents. Receives a trace of each OpenRouter request through OpenRouter Broadcast, using your own OpenRouter account."
+url: "https://langwatch.ai"
+docs: "https://langwatch.ai/docs/integration/openrouter-broadcast"
+tags:
+  - productivity
+  - research
+open_source: "https://github.com/langwatch/langwatch"
+date_added: "2026-12-30"
