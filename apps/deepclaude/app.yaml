@@ -1,0 +1,8 @@
+name: "DeepClaude"
+description: "Local proxy and CLI wrapper for running Claude Code's agent loop on OpenRouter, DeepSeek, or other Anthropic-compatible backends with live mid-session switching."
+url: "https://github.com/aattaran/deepclaude"
+docs: "https://github.com/aattaran/deepclaude#setup-per-backend"
+tags:
+  - coding
+open_source: "https://github.com/aattaran/deepclaude"
+date_added: "2026-12-30"
