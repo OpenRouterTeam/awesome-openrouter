@@ -1,0 +1,9 @@
+name: "CodeNomad"
+description: "Open-source (MIT) native Rust and Rune workspace for OpenCode V2 across Windows, macOS, Linux, WebAssembly, Android, and iOS. Supports BYOK OpenRouter models per conversation or Mission role, parallel Git worktrees, and direct paired HTTPS mobile remote control."
+url: "https://codenomad.neuralnomadsai.org/"
+docs: "https://neuralnomadsai.org/providers/openrouter/"
+tags:
+  - coding
+  - productivity
+open_source: "https://github.com/NeuralNomadsAI/CodeNomad"
+date_added: "2027-01-01"
